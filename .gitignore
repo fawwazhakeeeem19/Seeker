@@ -1,0 +1,42 @@
+# Environment
+.env
+
+# Output (reports, downloaded images)
+output/
+
+# OpenCode config
+.opencode/
+
+# FlareSolverr binary
+bin/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Package info
+*.egg-info/
+
+# Maigret cache (inside local clone)
+maigret/__pycache__/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Pyvis generated libs
+lib/
+
+# Local databases (CSV)
+databaselocal/
+
+# Proxy cache (deprecated)
+proxies.txt
